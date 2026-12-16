@@ -26,22 +26,20 @@
 
 	4. Структура проекта
 
-"""text
 project/
-├── data/                     # два исходных CSV UCI
-├── notebooks/
-│   └── wine_quality_analysis.ipynb
-├── src/
-│   └── wine_quality_project.py
-├── artifacts/                # сохранённая модель
-├── reports/                  # метрики, прогнозы и графики
-├── requirements.txt
-└── README.md
-"""
+	data/                     # два исходных CSV UCI
+	notebooks/
+		wine_quality_analysis.ipynb
+	src/
+		wine_quality_project.py
+	artifacts/                # сохранённая модель
+	reports/                  # метрики, прогнозы и графики
+	requirements.txt
+	README.md
 
 	5. Установка и запуск
 
-Рекомендуется Python 3.11–3.14. В "requirements.txt" расписаны библиотеки и их версии, использованные при подготовке проекта:
+Рекомендуется Python 3.13–3.14. В "requirements.txt" расписаны библиотеки и их версии, использованные при подготовке проекта:
 
 - Python 3.14;
 - numpy==2.5.5
@@ -54,8 +52,6 @@ project/
 - ipykernel==7.4.0
 
 Откройте "wine_quality_analysis.ipynb" и выполните все ячейки последовательно сверху вниз.
-
-	Получение данных
 
 При первом запуске автоматически пытается скачаться официальный ZIP-архив UCI. Если загрузка недоступна, скачайте архив по адресу <https://archive.ics.uci.edu/static/public/186/wine+quality.zip>, распакуйте "winequality-red.csv" и "winequality-white.csv" в папку "data/" и повторно запустите.
 
@@ -73,7 +69,7 @@ project/
 
 7. Применение сохранённой модели
 
-Пример после выполнения ноутбука:
+Пример после выполнения:
 
 """python
 from pathlib import Path
